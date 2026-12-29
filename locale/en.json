@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Delete sessions",
-    "description": "Adds a “Delete session…” danger action to every session’s ••• menu. After confirmation it stops the session, permanently removes its JSONL log, and clears its workspace, archive, pin, and projection-cache records. The action is owner-only and supports the JSONL session store; SQLite storage is refused."
+    "description": "Adds a “Delete session” danger action to every session’s ••• menu. After confirmation it stops the session, permanently removes its JSONL log, and clears its workspace, archive, pin, and projection-cache records. The action is owner-only and supports the JSONL session store; SQLite storage is refused."
   }
 }

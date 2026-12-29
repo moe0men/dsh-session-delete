@@ -1,6 +1,6 @@
 {
   "name": "@local/session-delete",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "private": true,
   "type": "module",
   "description": "Permanently deletes DeepSeek Harness sessions from the sidebar menu",

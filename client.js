@@ -49,7 +49,7 @@ window.__ModuleLoader__.load({
 
     const DICTIONARIES = {
       en: {
-        'menu.delete': 'Delete session…',
+        'menu.delete': 'Delete session',
         'confirm.title': 'Delete session?',
         'confirm.desc': 'The session “{title}” will be permanently deleted from disk. This cannot be undone.',
         'confirm.untitled': 'Untitled session',
@@ -91,7 +91,7 @@ window.__ModuleLoader__.load({
         'toast.cleaned': 'Related data cleaned up',
       },
       ru: {
-        'menu.delete': 'Удалить сессию…',
+        'menu.delete': 'Удалить сессию',
         'confirm.title': 'Удалить сессию?',
         'confirm.desc': 'Сессия «{title}» будет удалена с диска без возможности восстановления.',
         'confirm.untitled': 'Сессия без названия',
